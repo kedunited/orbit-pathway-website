@@ -212,3 +212,8 @@ footer{
 @media(prefers-reduced-motion:reduce){
   *,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
 }
+
+/* Official Orbit Pathway logo */
+.site-logo-image{display:block;width:190px;height:auto;max-height:58px;object-fit:contain;border-radius:3px}
+.nav .brand:has(.site-logo-image),.nav a.logo:has(.site-logo-image){display:flex;align-items:center;line-height:0}
+@media(max-width:680px){.site-logo-image{width:155px;max-height:48px}}
