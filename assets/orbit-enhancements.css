@@ -121,3 +121,94 @@ footer{
 @media(prefers-reduced-motion:reduce){
   *,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
 }
+
+/* Orbit Pathway palette adaptation inspired by Multipage_colourful_cv.
+   Preserve Orbit's corporate navy and champagne gold, adding clear azure
+   and restrained warm amber for brighter, more distinctive gradients. */
+:root{
+  --op-navy:#081a35;
+  --op-blue:#123d70;
+  --op-blue2:#1766a8;
+  --op-azure:#19a5df;
+  --op-azure-deep:#2563eb;
+  --op-gold:#d8b36c;
+  --op-gold-light:#f5e4bd;
+  --op-amber:#ed873f;
+  --op-amber-soft:#f6a15e;
+  --op-ink:#14243a;
+  --op-muted:#68788d;
+  --op-line:#e3eaf2;
+  --op-surface:#f4f7fb;
+}
+.top,.bar{
+  background:linear-gradient(108deg,#071329 0%,#103765 48%,#176da0 100%)!important;
+}
+.nav{
+  border-bottom-color:rgba(25,165,223,.18);
+}
+.hero{
+  background-image:
+    radial-gradient(ellipse at 82% 15%,rgba(25,165,223,.24),transparent 34%),
+    radial-gradient(ellipse at 12% 92%,rgba(237,135,63,.14),transparent 36%),
+    linear-gradient(112deg,rgba(6,17,37,.98) 0%,rgba(13,43,77,.95) 55%,rgba(23,83,126,.82) 100%)!important;
+}
+.hero:before{
+  background:
+    radial-gradient(ellipse at 78% 18%,rgba(25,165,223,.16),transparent 34%),
+    radial-gradient(ellipse at 10% 100%,rgba(237,135,63,.13),transparent 40%),
+    radial-gradient(ellipse at 94% 88%,rgba(216,179,108,.13),transparent 30%);
+}
+.hero h1 span{
+  background:linear-gradient(100deg,#f7e8c7 0%,#d8b36c 38%,#f19a5d 70%,#77d4f5 100%);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.eyebrow{color:#a66e35}
+.hero .eyebrow{color:#f0d7a8}
+.btn{
+  background:linear-gradient(112deg,#f4e3bd 0%,#d8b36c 44%,#ee9859 100%)!important;
+  color:#10213c!important;
+  box-shadow:0 8px 22px rgba(196,133,61,.2);
+}
+.btn:hover{box-shadow:0 14px 28px rgba(196,133,61,.28)}
+.btn.dark{
+  background:linear-gradient(115deg,#0b1932 0%,#174875 75%,#168fc5 145%)!important;
+  color:#fff!important;
+  border:1px solid rgba(216,179,108,.55);
+}
+.outline:hover{border-color:#e8c987}
+.proof{
+  background:linear-gradient(100deg,#fff 0%,#f2f8fc 48%,#fff8ef 100%);
+}
+.proof-icon{
+  background:linear-gradient(140deg,#e8f5fc 0%,#f6edda 58%,#fbe6d7 100%);
+  box-shadow:inset 0 0 0 1px rgba(25,165,223,.13);
+}
+.services,.process{
+  background:linear-gradient(180deg,#f8fafc 0%,#edf3f8 100%)!important;
+}
+.service:hover{border-color:rgba(25,165,223,.36)}
+.service-icon{color:#a66e35}
+.learn:hover{color:#176da0}
+.step{border-top-color:#d8b36c}
+.feature{
+  background:
+    radial-gradient(ellipse at 84% 12%,rgba(25,165,223,.24),transparent 33%),
+    radial-gradient(ellipse at 8% 90%,rgba(237,135,63,.13),transparent 34%),
+    linear-gradient(112deg,#07152d 0%,#123b67 62%,#1a5a83 100%)!important;
+}
+.cta{
+  background-image:
+    radial-gradient(ellipse at 88% 10%,rgba(25,165,223,.2),transparent 32%),
+    radial-gradient(ellipse at 10% 100%,rgba(237,135,63,.13),transparent 32%),
+    linear-gradient(100deg,rgba(7,20,42,.97),rgba(20,65,98,.94))!important;
+}
+.form input:focus,.form select:focus,.form textarea:focus{
+  border-color:#19a5df;
+  box-shadow:0 0 0 3px rgba(25,165,223,.14),0 0 0 6px rgba(216,179,108,.08);
+}
+footer{
+  background:linear-gradient(112deg,#061329 0%,#0d2b4e 58%,#15547b 100%)!important;
+}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+}
