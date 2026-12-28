@@ -1,11 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 496" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1320 300" role="img" aria-labelledby="title desc">
 <title id="title">Orbit Pathway Limited</title>
-<desc id="desc">Orbit Pathway Limited logo featuring a gold orbit symbol and navy wordmark on a transparent background.</desc>
-<g fill="none" stroke="#293650" stroke-width="18" stroke-linecap="round">
-  <path d="M 225 70 A 220 220 0 1 0 445 290" />
+<desc id="desc">Orbit Pathway Limited wordmark with a gold and navy orbit symbol, with the full company name on one line.</desc>
+<g fill="none" stroke="#293650" stroke-width="12" stroke-linecap="round">
+  <path d="M 110 42 A 108 108 0 1 0 218 150" />
 </g>
-<circle cx="245" cy="275" r="151" fill="#ffbd4a"/>
-<circle cx="245" cy="45" r="78" fill="#ffbd4a"/>
-<text x="405" y="335" fill="#293650" font-family="Arial, Helvetica, sans-serif" font-size="258" font-weight="800" letter-spacing="-7">ORBIT</text>
-<text x="470" y="405" fill="#293650" font-family="Arial, Helvetica, sans-serif" font-size="59" font-weight="800" letter-spacing="-1">PATHWAY LIMITED</text>
+<circle cx="126" cy="160" r="74" fill="#ffbd4a"/>
+<circle cx="126" cy="38" r="27" fill="#ffbd4a"/>
+<circle cx="230" cy="160" r="17" fill="#293650"/>
+<text x="300" y="188" fill="#293650" font-family="Arial, Helvetica, sans-serif" font-size="78" font-weight="800" letter-spacing="-2.6">ORBIT PATHWAY</text>
+<text x="950" y="184" fill="#C69231" font-family="Arial, Helvetica, sans-serif" font-size="48" font-weight="800" letter-spacing="-1">LIMITED</text>
 </svg>
