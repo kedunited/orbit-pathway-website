@@ -40,4 +40,77 @@ footer{background:#0B1B33}
 
 /* Book a consultation: hero heading in white */
 .hero h1{color:#FFFFFF}
-</style></head><body><div class="bar"><span>Orbit Pathway Limited · Nigeria</span><span>+234 813 729 9812 · admin@orbitpathway.com</span></div><nav class="nav"><a class="logo" href="index.html" style="display:flex;align-items:center;background:transparent;border:0;padding:0;box-shadow:none"><img src="assets/orbit-logo.svg?v=20261219" alt="Orbit Pathway Limited" style="display:block;width:205px;max-width:42vw;height:auto;max-height:54px;object-fit:contain"></a><div class="navlinks"><a href="index.html">Home</a><a href="services.html">Services</a><a href="pricing.html">Pricing</a><a href="taxcare.html">Orbit TaxCare</a><a href="book.html">Book a Chat</a></div><a href="our-work.html">Our Work</a></nav><section class="hero"><div class="eyebrow">Let's talk</div><h1>Book a consultation with Orbit Pathway.</h1><p>Tell us a little about your needs. We'll use your enquiry to start a conversation and agree a suitable appointment.</p></section><main class="wrap"><h2>Request a consultation</h2><p class="muted">Complete the form. It will prepare a WhatsApp message to our team for you to review and send.</p><form class="form" onsubmit="sendBooking(event)"><div class="row"><div><label for="name">Full name</label><input id="name" required></div><div><label for="phone">Phone number</label><input id="phone" required></div></div><label for="email">Email address</label><input id="email" type="email" required><label for="type">I am enquiring as</label><select id="type"><option>Individual</option><option>Business / Company</option><option>Organisation</option></select><label for="service">Service required</label><select id="service"><option>Tax filing consultation</option><option>NIL VAT Filing</option><option>Tax Onboarding</option><option>CAC / Corporate Services</option><option>Accounting & Bookkeeping</option><option>Business Advisory</option><option>Graphics Design / Printing</option><option>Other</option></select><div class="row"><div><label for="date">Preferred date</label><input id="date" type="date"></div><div><label for="time">Preferred time</label><select id="time"><option>Morning (9am–12pm)</option><option>Afternoon (12pm–3pm)</option><option>Late afternoon (3pm–5pm)</option></select></div></div><label for="notes">Briefly describe what you need</label><textarea id="notes" placeholder="Please do not include passwords, OTPs or sensitive account details."></textarea><button class="btn" type="submit">Continue to WhatsApp</button></form></main><script>function sendBooking(e){e.preventDefault();const v=id=>document.getElementById(id).value;const msg='Hello Orbit Pathway, I would like to request a consultation.\nName: '+v('name')+'\nPhone: '+v('phone')+'\nEmail: '+v('email')+'\nClient type: '+v('type')+'\nService: '+v('service')+'\nPreferred date: '+v('date')+'\nPreferred time: '+v('time')+'\nDetails: '+v('notes');window.open('https://wa.me/2348137299812?text='+encodeURIComponent(msg),'_blank')}</script><footer><strong>ORBIT PATHWAY LIMITED</strong><br>Professional support. Practical solutions. Forward progress.<br><br><a href="mailto:admin@orbitpathway.com">admin@orbitpathway.com</a> · <a href="https://wa.me/2348137299812">WhatsApp +2348137299812</a><br><small>© <span id="year"></span> Orbit Pathway Limited</small><div class="social-links" aria-label="Follow Orbit Pathway"><span>Follow us:</span> <a href="https://www.facebook.com/orbitpathwaylimited" target="_blank" rel="noopener noreferrer">Facebook</a> · <a href="https://www.instagram.com/orbitpathwaylimited/" target="_blank" rel="noopener noreferrer">Instagram</a> · <a href="https://x.com/orbitpathwayltd" target="_blank" rel="noopener noreferrer">X (Twitter)</a></div></footer><script>document.getElementById('year').textContent=new Date().getFullYear();</script></body></html>
+</style>
+<style id="orbit-site-palette">
+/* Orbit Pathway site-wide palette */
+:root{
+  --op-primary:#C7F300;
+  --op-secondary:#4330C2;
+  --op-accent:#4330C2;
+  --op-background:#050505;
+  --op-surface:#4C4C4C;
+  --op-text:#FFFFFF;
+  --op-border:#777777;
+  --gold:var(--op-primary);
+  --gold-bright:var(--op-primary);
+  --navy:var(--op-background);
+  --deep:var(--op-background);
+  --blue:var(--op-secondary);
+  --pale:var(--op-surface);
+  --line:var(--op-border);
+  --muted:#D0D0D0;
+  --n:var(--op-background);
+  --g:var(--op-primary);
+  --p:var(--op-surface);
+  --m:#D0D0D0;
+}
+html,body{background:var(--op-background)!important;color:var(--op-text)!important}
+body{color:var(--op-text)!important}
+main,.section,.wrap{background-color:var(--op-background)}
+section:not(.hero):not(.cta){background-color:var(--op-background)}
+nav.nav,.nav,.bar,.top{background:var(--op-background)!important;color:var(--op-text)!important;border-color:var(--op-border)!important}
+nav a,.nav a,.navlinks a,.links a,.brand,.logo{color:var(--op-text)}
+nav a:hover,.nav a:hover,.navlinks a:hover,.links a:hover{color:var(--op-primary)!important}
+h1,h2,h3,h4,h5,h6,.section h2,.intro h2,.card h3,.service h3,.form h3{color:var(--op-text)!important}
+p,.muted,.card p,.service p,.hero p,.intro p,.step p,.placeholder,.notice{color:#E0E0E0}
+.eyebrow,.service-icon,.learn,.label-kicker,.section-label{color:var(--op-primary)!important}
+.card,.service,.step,.form,.contact-card,.proof-item,.placeholder,.notice,.cta,.photo-label{
+  background:var(--op-surface)!important;color:var(--op-text)!important;border-color:var(--op-border)!important;
+}
+.proof,.proof-inner{background:var(--op-background)!important;border-color:var(--op-border)!important}
+.proof-item strong,.proof-item small{color:var(--op-text)!important}
+.proof-icon{background:var(--op-secondary)!important;color:var(--op-text)!important}
+.ticklist li{color:#E0E0E0}
+.ticklist li:before,.hero-points span:before{color:var(--op-primary)}
+.btn,.card .btn,.cta .btn,.feature .btn{
+  background:var(--op-primary)!important;color:#050505!important;border:1px solid var(--op-primary)!important;
+  box-shadow:none!important;
+}
+.btn:hover,.card .btn:hover,.cta .btn:hover{background:#D9FF24!important;color:#050505!important}
+.btn.dark,.outline,.secondary-btn{
+  background:var(--op-secondary)!important;color:var(--op-text)!important;border:1px solid var(--op-secondary)!important;
+}
+.outline{border-color:var(--op-primary)!important}
+.hero,.feature,.cta{color:var(--op-text)}
+.hero{background-color:var(--op-background)!important}
+.feature{background:var(--op-surface)!important;color:var(--op-text)!important}
+.feature h2,.feature p{color:var(--op-text)!important}
+.feature:after{border-color:rgba(199,243,0,.25)!important;box-shadow:0 0 0 45px rgba(199,243,0,.05),0 0 0 90px rgba(67,48,194,.08)!important}
+footer{background:var(--op-background)!important;color:var(--op-text)!important;border-top:1px solid var(--op-border)}
+footer a,.social-links a{color:var(--op-text)!important}
+footer a:hover,.social-links a:hover{color:var(--op-primary)!important}
+.form input,.form select,.form textarea,input,select,textarea{
+  background:#050505!important;color:var(--op-text)!important;border:1px solid var(--op-border)!important;
+}
+.form input::placeholder,.form textarea::placeholder,input::placeholder,textarea::placeholder{color:#BDBDBD}
+.form label{color:var(--op-text)!important}
+.price-row{border-color:var(--op-border)!important}
+.price-row strong,.tag{color:var(--op-primary)!important}
+.tag{background:var(--op-secondary)!important}
+a{ text-underline-offset:3px }
+@media(max-width:680px){
+  .links{background:var(--op-background)!important}
+}
+</style>
+
+</head><body><div class="bar"><span>Orbit Pathway Limited · Nigeria</span><span>+234 813 729 9812 · admin@orbitpathway.com</span></div><nav class="nav"><a class="logo" href="index.html" style="display:flex;align-items:center;background:transparent;border:0;padding:0;box-shadow:none"><img src="assets/orbit-logo.svg?v=20261219" alt="Orbit Pathway Limited" style="display:block;width:205px;max-width:42vw;height:auto;max-height:54px;object-fit:contain"></a><div class="navlinks"><a href="index.html">Home</a><a href="services.html">Services</a><a href="pricing.html">Pricing</a><a href="taxcare.html">Orbit TaxCare</a><a href="book.html">Book a Chat</a></div><a href="our-work.html">Our Work</a></nav><section class="hero"><div class="eyebrow">Let's talk</div><h1>Book a consultation with Orbit Pathway.</h1><p>Tell us a little about your needs. We'll use your enquiry to start a conversation and agree a suitable appointment.</p></section><main class="wrap"><h2>Request a consultation</h2><p class="muted">Complete the form. It will prepare a WhatsApp message to our team for you to review and send.</p><form class="form" onsubmit="sendBooking(event)"><div class="row"><div><label for="name">Full name</label><input id="name" required></div><div><label for="phone">Phone number</label><input id="phone" required></div></div><label for="email">Email address</label><input id="email" type="email" required><label for="type">I am enquiring as</label><select id="type"><option>Individual</option><option>Business / Company</option><option>Organisation</option></select><label for="service">Service required</label><select id="service"><option>Tax filing consultation</option><option>NIL VAT Filing</option><option>Tax Onboarding</option><option>CAC / Corporate Services</option><option>Accounting & Bookkeeping</option><option>Business Advisory</option><option>Graphics Design / Printing</option><option>Other</option></select><div class="row"><div><label for="date">Preferred date</label><input id="date" type="date"></div><div><label for="time">Preferred time</label><select id="time"><option>Morning (9am–12pm)</option><option>Afternoon (12pm–3pm)</option><option>Late afternoon (3pm–5pm)</option></select></div></div><label for="notes">Briefly describe what you need</label><textarea id="notes" placeholder="Please do not include passwords, OTPs or sensitive account details."></textarea><button class="btn" type="submit">Continue to WhatsApp</button></form></main><script>function sendBooking(e){e.preventDefault();const v=id=>document.getElementById(id).value;const msg='Hello Orbit Pathway, I would like to request a consultation.\nName: '+v('name')+'\nPhone: '+v('phone')+'\nEmail: '+v('email')+'\nClient type: '+v('type')+'\nService: '+v('service')+'\nPreferred date: '+v('date')+'\nPreferred time: '+v('time')+'\nDetails: '+v('notes');window.open('https://wa.me/2348137299812?text='+encodeURIComponent(msg),'_blank')}</script><footer><strong>ORBIT PATHWAY LIMITED</strong><br>Professional support. Practical solutions. Forward progress.<br><br><a href="mailto:admin@orbitpathway.com">admin@orbitpathway.com</a> · <a href="https://wa.me/2348137299812">WhatsApp +2348137299812</a><br><small>© <span id="year"></span> Orbit Pathway Limited</small><div class="social-links" aria-label="Follow Orbit Pathway"><span>Follow us:</span> <a href="https://www.facebook.com/orbitpathwaylimited" target="_blank" rel="noopener noreferrer">Facebook</a> · <a href="https://www.instagram.com/orbitpathwaylimited/" target="_blank" rel="noopener noreferrer">Instagram</a> · <a href="https://x.com/orbitpathwayltd" target="_blank" rel="noopener noreferrer">X (Twitter)</a></div></footer><script>document.getElementById('year').textContent=new Date().getFullYear();</script></body></html>
