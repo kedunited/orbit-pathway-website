@@ -72,13 +72,18 @@ footer.home-footer:after{content:"";position:absolute;z-index:-1;left:0;right:0;
 .quote-inner h2{color:#FFFFFF!important}
 .quote-inner p{color:#DCE6F2!important}
 .quote-inner .kicker{color:#F5B943!important}
+
+/* Keep LIMITED joined to the Orbit Pathway name in the homepage header */
+.brand-wordmark{display:inline-block;white-space:nowrap}
+.brand-wordmark .brand-limited{display:inline;color:var(--gold);font:800 .78em Manrope,sans-serif;letter-spacing:.01em;margin-left:2px}
+.brand-wordmark small{display:block}
 </style>
 </head>
 <body>
 <div class="topline"><span>Practical business support. Clear professional delivery.</span><span>Serving individuals, startups and established businesses · Nigeria and the World</span></div>
 <header>
 <nav class="nav">
-<a class="brand" href="https://orbitpathway.com/" aria-label="Orbit Pathway home"><span class="brandmark">OP</span><span>ORBIT PATHWAY<small>LIMITED · PROFESSIONAL SUPPORT</small></span></a>
+<a class="brand" href="https://orbitpathway.com/" aria-label="Orbit Pathway home"><span class="brandmark">OP</span><span class="brand-wordmark">ORBIT PATHWAY <b class="brand-limited">LIMITED</b><small>PROFESSIONAL SUPPORT</small></span></a>
 <button class="menu" aria-label="Open navigation" onclick="document.querySelector('.navlinks').classList.toggle('open')">☰</button>
 <div class="navlinks">
 <a href="#about">About</a><a href="#services">Our Services</a><a href="#taxcare">Orbit TaxCare</a><a href="#work">Our Work</a><a href="#process">How We Work</a><a href="https://orbitpathway.com/book.html" class="btn">Book a Consultation ↗</a>
