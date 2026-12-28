@@ -9,5 +9,5 @@
 <circle cx="230" cy="160" r="17" fill="#293650"/>
 <text x="300" y="188" fill="#293650" font-family="Arial, Helvetica, sans-serif" font-size="78" font-weight="800" letter-spacing="-2.6">ORBIT</text>
 <text x="535" y="188" fill="#C69231" font-family="Arial, Helvetica, sans-serif" font-size="78" font-weight="800" letter-spacing="-2.6">PATHWAY</text>
-<text x="965" y="184" fill="#293650" font-family="Arial, Helvetica, sans-serif" font-size="48" font-weight="800" letter-spacing="-1">LIMITED</text>
+<text x="965" y="188" fill="#293650" font-family="Arial, Helvetica, sans-serif" font-size="78" font-weight="800" letter-spacing="-2.6">LIMITED</text>
 </svg>
